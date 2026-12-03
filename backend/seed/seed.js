@@ -22,8 +22,8 @@ const profileData = {
     "Full Stack Developer specializing in MERN stack development, building responsive web applications, REST APIs, and scalable backend solutions. Currently expanding my expertise in AI, LLMs, RAG, and Agentic AI to develop intelligent applications.",
   about:
     "I'm a Full Stack Developer with hands-on experience building modern web applications using the MERN stack. My expertise includes React.js, Node.js, Express.js, MongoDB, REST APIs, and responsive UI development.I enjoy solving real-world problems through clean, scalable, and user-friendly software. Alongside full-stack development, I'm expanding my knowledge in Artificial Intelligence, Machine Learning, Large Language Models, Retrieval-Augmented Generation (RAG), and AI-powered applications.I'm passionate about continuous learning, building innovative projects, and developing solutions that combine modern web technologies with AI.",
-  avatarUrl: img("/dk.jpeg"),
-  resumeUrl: "https://drive.google.com/uc?export=download&id=1igoVwwTba79woxFRtAGWIM27iCMsttsl",
+  avatarUrl: img("/dk.png"),
+  resumeUrl: "https://drive.google.com/file/d/1KTVupzeURfmRPKaMglRmSNGd8VKGyD8X/view?usp=sharing",
   education: {
     degree: "BE EEE",
     institution: "Anna University",
